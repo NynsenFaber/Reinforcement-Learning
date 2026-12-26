@@ -1,6 +1,9 @@
 # Reinforcement Learning
 
-RL algorithms I am studying, trained on Gymnasium environments.
+This repository contains RL algorithm I am studying. I write the algorithms on general objects and environments. The algorithms are written to work with Pytorch tensor and for environments that can be run in parallel. So far it contains 
+- SARSA
+- Qlearning
+- DQN
 
 | Path | Content |
 |---|---|
@@ -19,4 +22,3 @@ uv run ruff check .             # lint
 uv run ruff format .            # format
 ```
 
-New algorithm: add a file in `src/rl/algorithms/` that depends only on `Environment`, never on Gymnasium.
