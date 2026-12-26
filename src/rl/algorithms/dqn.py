@@ -25,8 +25,7 @@ class QLearningCompleteParams:
 
 def QLearningComplete(env: Environment, Q: nn.Module, p: QLearningCompleteParams) -> None:
     """
-    Q-learning with replay buffer and target network (DQN). After termination the environment
-    restarts, thus the transition termination -> start is not valid and is never stored.
+    Q-learning with replay buffer and target network (DQN). 
     """
     logging.getLogger("QLearning").info("Start Q Learning")
 

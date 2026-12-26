@@ -21,9 +21,7 @@ class SARSAParams:
 
 def SARSA(env: Environment, Q: nn.Module, p: SARSAParams) -> None:
     """
-    SARSA algorithm with batching and next step validation mask. The procedure after termination
-    is to restart the environment, thus the transition termination -> start is not valid
-    and must be not used to train the Q function.
+    SARSA algorithm with batching and next step validation mask. 
     """
     logging.getLogger("SARSA").info("Start training ")
 

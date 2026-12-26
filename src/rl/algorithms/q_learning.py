@@ -21,9 +21,7 @@ class QLearningParams:
 
 def QLearning(env: Environment, Q: nn.Module, p: QLearningParams) -> None:
     """
-    QLearning algorithm with batching and next step validation mask. The procedure after termination
-    is to restart the environment, thus the transition termination -> start is not valid
-    and must be not used to train the Q function.
+    QLearning algorithm with batching and next step validation mask. 
     """
     logging.getLogger("QLearning").info("Start Q Learning")
 
