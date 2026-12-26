@@ -1,0 +1,33 @@
+[project]
+name = "reinforcement-learning"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "gymnasium>=1.4.0",
+    "numpy>=2.5.5",
+    "torch>=2.16.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "rl"
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["SARSA_and_Q_learning.ipynb"] # original study notebook, kept as is
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
